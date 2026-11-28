@@ -1,21 +1,21 @@
 # Monitor Smart TV 40–43" (Samsung, LG, TCL, Xiaomi, Philips, Sony con buen sistema) — presupuesto $200.000
-Actualizado: 2026-11-28 0912 (hora Chile). Fuente: Solotodo (historial por tienda) + Falabella directo.
+Actualizado: 2026-11-28 1512 (hora Chile). Fuente: Solotodo (historial por tienda) + Falabella directo.
 
 ## Resumen por modelo (mejor precio actual en Chile)
 
 | Modelo | Tamaño/Res/Sistema | Mejor precio hoy | Tienda | Mín. histórico (desde mayo) | Precio normal ago–nov | vs. revisión anterior | Veredicto |
 |---|---|---|---|---|---|---|---|
 | Samsung QN40Q5FAAGXZS | 40" Full HD · Tizen | **$128.243** | [ABC](https://www.abc.cl/smart-tv-qled-40-samsung-fhd-tizen-qn40q5faagxzs/29454388.html) | $128.243 (ABC, 2026-11-27) | $213.990 | = | 🟢 mínimo histórico (desde mayo) |
-| Samsung UN40F6000FGXZS | 40" Full HD · Tizen | **$159.990** | [Paris Marketplace](https://www.paris.cl/40-fhd-f6000-smart-tv-2025-MKC0SKHXUX.html) | $159.990 (Paris Marketplace, 2026-11-28) | $219.990 | ▼ $10.000 | 🟢 mínimo histórico (desde mayo) |
+| Samsung UN40F6000FGXZS | 40" Full HD · Tizen | **$159.990** | [Paris Marketplace](https://www.paris.cl/40-fhd-f6000-smart-tv-2025-MKC0SKHXUX.html) | $159.990 (Paris Marketplace, 2026-11-28) | $219.990 | = | 🟢 mínimo histórico (desde mayo) |
 | AOC 43S5155 | 43" Full HD · Roku TV | **$169.990** | [Hites](https://www.hites.com/led-43-aoc-43s5155-full-hd-smart-tv-973734001.html) | $145.990 (Ripley Marketplace, 2026-06-01) | $199.390 | = | 🔴 caro vs. su historial |
 | TCL 40S5LR | 40" Full HD · Roku TV | **$169.990** | [Lider](https://www.lider.cl/ip/Televisor-Smart-TV-TCL-Roku-TV-40-QLED-FHD-S5LR/00693757487905) | $159.990 (Lider, 2026-08-19) | $179.990 | = | 🟡 aceptable |
 | TCL 43S5LR | 43" Full HD · Roku TV | **$179.990** | [ABC](https://www.abc.cl/smart-tv-qled-fhd-43-tcl-roku-tv-s5lr/29390126.html) | $179.990 (Paris Marketplace, 2026-06-04) | $239.990 | = | 🟢 mínimo histórico (desde mayo) |
-| Xiaomi TV A 43F 2026 [63897] | 43" Full HD · Google TV | **$184.990** | [Lider Marketplace](https://www.lider.cl/ip/SMART-TV-XIAOMI-TV-A-43/00694194870534) | $169.990 (Falabella Marketplace, 2026-06-01) | $199.990 |  | 🟡 aceptable |
+| Xiaomi TV A 43F 2026 [63897] | 43" Full HD · Google TV | **$184.990** | [Lider Marketplace](https://www.lider.cl/ip/SMART-TV-XIAOMI-TV-A-43/00694194870534) | $169.990 (Falabella Marketplace, 2026-06-01) | $199.990 | = | 🟡 aceptable |
 | Samsung UN43U8000HGXZS | 43" 4K Ultra HD · Tizen | **$188.991** | [Lider](https://www.lider.cl/ip/Televisor-43-Crystal-UHD-U8000H-4K-Samsung-Vision-AI-Smart-TV-2026/00880609796433) | $188.991 (Lider, 2026-11-25) | $299.990 | = | 🟢 mínimo histórico (desde mayo) |
 | LG 43LB6500PSB | 43" Full HD · webOS | **$189.990** | [Hites](https://www.hites.com/led-43-lg-43lb6500psb-full-hd-smart-tv-984665001.html) | $169.990 (Paris Marketplace, 2026-10-05) | $229.990 | = | 🟡 aceptable |
 | LG 43NU800BPSC | 43" 4K Ultra HD · webOS | **$199.990** | [Paris](https://www.paris.cl/smart-tv-nanocell-43-4k-nano-uhd-ai-nu80-2026-491826999.html) | $179.990 (Paris, 2026-10-07) | $269.990 | = | 🟡 aceptable |
 | TCL 43S5K | 43" Full HD · Google TV | **$199.990** | [Paris Marketplace](https://www.paris.cl/qled-smart-tv-43-full-hd-s5k-MKWUKXD8EB.html) | $169.990 (Ripley Marketplace, 2026-10-27) | $229.828 | = | 🔴 caro vs. su historial |
-| LG 43NU855BPSA | 43" 4K Ultra HD · webOS | **$206.991** | [Ripley Marketplace](https://simple.ripley.cl/MPM10003424856) | $199.990 (Paris Marketplace, 2026-11-11) | $269.990 | ▼ $2.999 | 🟢 a ≤5% del mínimo histórico |
+| LG 43NU855BPSA | 43" 4K Ultra HD · webOS | **$206.991** | [Ripley Marketplace](https://simple.ripley.cl/MPM10003424856) | $199.990 (Paris Marketplace, 2026-11-11) | $269.990 | = | 🟢 a ≤5% del mínimo histórico |
 
 ## Todas las ofertas bajo $200.000 (por tienda)
 
@@ -55,12 +55,12 @@ Actualizado: 2026-11-28 0912 (hora Chile). Fuente: Solotodo (historial por tiend
 |---|---|---|---|
 | **$179.990** | cmr: $179.990, event: $189.990, normal: $299.989 | [40 FHD F6000 Smart TV 2025](https://www.falabella.com/falabella-cl/product/146584886/40-fhd-f6000-smart-tv-2025) | Falabella (vende Samsung) |
 | **$199.990** | cmr: $199.990, event: $209.990, normal: $259.990 | [Smart TV 43 FHD AI LB65 2026](https://www.falabella.com/falabella-cl/product/155754417/smart-tv-lg-43-fhd-ai-lb65-2026) | Falabella (vende Lg Electronics Inc Chile Limitada) |
+| **$219.990** | cmr: $219.990, event: $229.990, normal: $363.990 | [43" Crystal UHD U8000H 4K Vision AI Smart TV (2026)](https://www.falabella.com/falabella-cl/product/153969109/43-crystal-uhd-u8000h-4k-samsung-smart-tv-2026) | Falabella (vende Samsung) |
 | **$219.990** | cmr: $219.990, event: $229.990, normal: $429.990 | [Smart TV 43 NANO 4K UHD AI NU85 2026 + Magic Remote.](https://www.falabella.com/falabella-cl/product/155245044/smart-tv-43-lg-nano-4k-uhd-ai-nu85-2026) | Falabella (vende Lg Electronics Inc Chile Limitada) |
 | **$219.990** | internet: $219.990, normal: $319.990 | [SMART TV 43" NANO UHD AI NU800 4K 2026](https://www.falabella.com/falabella-cl/product/80758814/smart-tv-43-nano-uhd-ai-nu800-4k-2026-lg) | Falabella (vende Falabella) |
 | **$219.990** | cmr: $219.990, internet: $229.990, normal: $269.990 | [SMART TV 43" FHD AI LB65 2026](https://www.falabella.com/falabella-cl/product/80758791/smart-tv-43-fhd-ai-lb65-2026-lg) | Falabella (vende Falabella) |
-| **$229.990** | internet: $229.990, normal: $399.990 | [43" Crystal UHD U8000H 4K Vision AI Smart TV (2026)](https://www.falabella.com/falabella-cl/product/80767573/43-crystal-uhd-u8000h-4k-samsung-vision-ai-smart-tv-2026) | Falabella (vende Falabella) |
 | **$229.990** | cmr: $229.990, event: $239.990, normal: $412.990 | [43" Crystal UHD U8500H 4K Vision AI Smart TV (2026) + Control por Voz](https://www.falabella.com/falabella-cl/product/153969114/43-crystal-uhd-u8500h-4k-samsung-smart-tv-2026) | Falabella (vende Samsung) |
-| **$229.990** | event: $229.990, normal: $363.990 | [43" Crystal UHD U8000H 4K Vision AI Smart TV (2026)](https://www.falabella.com/falabella-cl/product/153969109/43-crystal-uhd-u8000h-4k-samsung-smart-tv-2026) | Falabella (vende Samsung) |
+| **$229.990** | internet: $229.990, normal: $399.990 | [43" Crystal UHD U8000H 4K Vision AI Smart TV (2026)](https://www.falabella.com/falabella-cl/product/80767573/43-crystal-uhd-u8000h-4k-samsung-vision-ai-smart-tv-2026) | Falabella (vende Falabella) |
 | **$229.990** | cmr: $229.990, event: $234.990, normal: $249.990 | [Televisor Smart TV A Pro QLED 43" 4K UHD Google TV 2026.](https://www.falabella.com/falabella-cl/product/150774752/xiaomi-tv-a-pro-43u-2026-43-qled-4k-3840-x-2160) | Falabella (vende Xiaomi) |
 | **$269.990** | cmr: $269.990, event: $279.990, normal: $468.990 | [43 Mini LED M70H 4K Vision AI Smart TV 2026.](https://www.falabella.com/falabella-cl/product/153969098/43-mini-led-m70h-4k-samsung-smart-tv-2026) | Falabella (vende Samsung) |
 | **$279.990** | internet: $279.990, normal: $469.990 | [43" Mini LED M70H 4K Vision AI Smart TV (2026)](https://www.falabella.com/falabella-cl/product/80768186/43-mini-led-m70h-4k-samsung-vision-ai-smart-tv-2026) | Falabella (vende Falabella) |
