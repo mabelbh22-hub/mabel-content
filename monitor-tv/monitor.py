@@ -12,6 +12,7 @@ Fuentes:
 Uso: python3 monitor-tv/monitor.py   -> escribe monitor-tv/REPORTE.md y monitor-tv/data/snapshot-*.json
 """
 import datetime as dt
+import html as html_lib
 import glob
 import json
 import os
@@ -119,6 +120,47 @@ def falabella():
     return rows
 
 
+def abc():
+    """ABC: precio con Tarjeta abc (solo visible en su web), precio Internet y Normal, y si está agotado."""
+    ua = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130.0 Safari/537.36"}
+    rows = []
+    try:
+        cat = urllib.request.urlopen(urllib.request.Request(
+            "https://www.abc.cl/tecnologia/televisores/?start=0&sz=300", headers=ua), timeout=90).read().decode("utf-8", "ignore")
+    except Exception as exc:
+        print("ABC falló:", exc)
+        return rows
+    links = sorted(set(re.findall(r'href="(/[^"]*-(?:40|43)-[^"]*/\d+\.html)"', cat)))
+    for link in links:
+        if not re.search(r"samsung|lg|tcl|xiaomi|philips|sony|aoc|hisense", link, re.I) or re.search(r"vidaa", link, re.I):
+            continue
+        if re.search(r"hisense", link, re.I) and not re.search(r"google", link, re.I):
+            continue
+        try:
+            h = urllib.request.urlopen(urllib.request.Request("https://www.abc.cl" + link, headers=ua),
+                                       timeout=60).read().decode("utf-8", "ignore")
+        except Exception as exc:
+            print("ABC producto falló:", link, exc)
+            continue
+        m = re.search(r'"name":"([^"]*)","price"', h.replace("&quot;", '"'))
+        name = html_lib.unescape(m.group(1)) if m else link
+        prices = {}
+        # Precio con tarjeta: el primer price-value seguido del ícono de Tarjeta abc
+        mt = re.search(r'price-value[^>]*>\s*\$([\d.]+)\s*<(?:(?!price-value).){0,600}?tarjeta-icon', h, re.S)
+        if mt:
+            prices["Tarjeta abc"] = int(mt.group(1).replace(".", ""))
+        for label in ("Internet", "Normal"):
+            ml = re.search(r'price-label[^>]*>\s*' + label + r'\s*<.{0,400}?\$([\d.]+)', h, re.S) or \
+                 re.search(r'\$([\d.]+)\s*<.{0,300}?price-label[^>]*>\s*' + label, h, re.S)
+            if ml:
+                prices[label] = int(ml.group(1).replace(".", ""))
+        soldout = bool(re.search(r'disabled>\s*Agotado', h))
+        best = min(v for k, v in prices.items() if k != "Normal") if any(k != "Normal" for k in prices) else None
+        rows.append({"model": name, "store": "ABC", "prices": prices, "best": best, "soldout": soldout,
+                     "url": "https://www.abc.cl" + link, "source": "abc"})
+    return rows
+
+
 def fmt(v):
     return "–" if v is None else "$" + f"{v:,.0f}".replace(",", ".")
 
@@ -142,9 +184,9 @@ def main():
     os.makedirs(DATA, exist_ok=True)
     prev_files = sorted(glob.glob(os.path.join(DATA, "snapshot-*.json")))
     prev = json.load(open(prev_files[-1])) if prev_files else None
-    st, fb = solotodo(), falabella()
+    st, fb, ab = solotodo(), falabella(), abc()
     stamp = NOW.astimezone(dt.timezone(dt.timedelta(hours=-3))).strftime("%Y-%m-%d_%H%M")
-    json.dump({"taken": NOW.isoformat(), "solotodo": st, "falabella": fb},
+    json.dump({"taken": NOW.isoformat(), "solotodo": st, "falabella": fb, "abc": ab},
               open(os.path.join(DATA, f"snapshot-{stamp}.json"), "w"), ensure_ascii=False, indent=1)
 
     prev_best = {}
@@ -197,6 +239,14 @@ def main():
         lines.append(f"| **{fmt(r['best'])}** | {pr} | [{r['model']}]({r['url']}) | {r['store']} |")
         if r["best"] < BUDGET:
             alerts.append(f"{r['model']} {fmt(r['best'])} en {r['store']} ({pr})")
+
+    lines += ["", "## ABC directo (incluye precio con Tarjeta abc)", "",
+              "| Mejor precio | Precios | Modelo | Estado |", "|---|---|---|---|"]
+    for r in sorted([r for r in ab if r["best"]], key=lambda r: r["best"]):
+        pr = ", ".join(f"{k}: {fmt(v)}" for k, v in r["prices"].items())
+        lines.append(f"| **{fmt(r['best'])}** | {pr} | [{r['model']}]({r['url']}) | {'AGOTADO' if r['soldout'] else 'disponible'} |")
+        if r["best"] < BUDGET and not r["soldout"]:
+            alerts.append(f"{r['model']} {fmt(r['best'])} en ABC ({pr})")
 
     lines += ["", "_Criterio: 'mínimo histórico' = precio más bajo registrado en cualquier tienda chilena desde mayo 2026 "
               "(incluye CyberDay de junio y el Cyber de octubre). 'Precio normal inflado' = el precio tachado subió >15% "
