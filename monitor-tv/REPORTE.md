@@ -1,7 +1,36 @@
 # Monitor Smart TV 40–43" (Samsung, LG, TCL, Xiaomi, Philips, Sony con buen sistema) — presupuesto $200.000
-Actualizado: 2026-11-28 2112 (hora Chile). Fuente: Solotodo (historial por tienda) + Falabella directo.
+Actualizado: 2026-11-28 2147 (hora Chile). Fuente: Solotodo (historial por tienda) + Falabella y ABC directo.
 
-## Resumen por modelo (mejor precio actual en Chile)
+## ✅ Lo que puedes pagar (cualquier medio de pago, Tarjeta Cencosud en Paris o CMR en Falabella)
+
+| Precio | Condición | Modelo | Tamaño/Res/Sistema | Tienda | Mín. histórico (cualquier tarjeta) | vs. revisión anterior |
+|---|---|---|---|---|---|---|
+| **$159.990** | Tarjeta Cencosud | Samsung UN40F6000FGXZS | 40" Full HD · Tizen | [Paris Marketplace](https://www.paris.cl/40-fhd-f6000-smart-tv-2025-MKC0SKHXUX.html) | $159.990 | = |
+| **$169.990** | Tarjeta Cencosud | Samsung QN40Q5FAAGXZS | 40" Full HD · Tizen | [Paris Marketplace](https://www.paris.cl/40-qled-q5faa-full-hd-smart-tv-MKUB1HZ6SF.html) | $128.243 | = |
+| **$169.990** | cualquier pago | AOC 43S5155 | 43" Full HD · Roku TV | [Hites](https://www.hites.com/led-43-aoc-43s5155-full-hd-smart-tv-973734001.html) | $145.990 | = |
+| **$169.990** | cualquier pago | TCL 40S5LR | 40" Full HD · Roku TV | [Lider](https://www.lider.cl/ip/Televisor-Smart-TV-TCL-Roku-TV-40-QLED-FHD-S5LR/00693757487905) | $159.990 | = |
+| **$170.991** | cualquier pago | Smart TV QLED 40 Samsung FHD Tizen QN40Q5FAAGXZS | | [ABC directo](https://www.abc.cl/smart-tv-qled-40-samsung-fhd-tizen-qn40q5faagxzs/29454388.html) | | |
+| **$179.990** | cualquier pago | Smart LED TV 43 AOC FHD 43S5155 Negro | | [ABC directo](https://www.abc.cl/smart-led-tv-43-aoc-fhd-43s5155-negro/29176043.html) | | |
+| **$184.990** | cualquier pago | Xiaomi TV A 43F 2026 [63897] | 43" Full HD · Google TV | [Lider Marketplace](https://www.lider.cl/ip/SMART-TV-XIAOMI-TV-A-43/00694194870534) | $169.990 | = |
+| **$189.990** | cualquier pago | TCL 43S5LR | 43" Full HD · Roku TV | [ABC](https://www.abc.cl/smart-tv-qled-fhd-43-tcl-roku-tv-s5lr/29390126.html) | $179.990 | = |
+| **$189.990** | cualquier pago | LG 43LB6500PSB | 43" Full HD · webOS | [Hites](https://www.hites.com/led-43-lg-43lb6500psb-full-hd-smart-tv-984665001.html) | $169.990 | = |
+| **$189.990** | cualquier pago | Smart TV QLED FHD 43 TCL Roku TV S5LR | | [ABC directo](https://www.abc.cl/smart-tv-qled-fhd-43-tcl-roku-tv-s5lr/29390126.html) | | |
+| **$199.990** | Tarjeta Cencosud | LG 43NU800BPSC | 43" 4K Ultra HD · webOS | [Paris](https://www.paris.cl/smart-tv-nanocell-43-4k-nano-uhd-ai-nu80-2026-491826999.html) | $179.990 | = |
+| **$199.990** | Tarjeta Cencosud | TCL 43S5K | 43" Full HD · Google TV | [Paris Marketplace](https://www.paris.cl/qled-smart-tv-43-full-hd-s5k-MKWUKXD8EB.html) | $169.990 | = |
+| **$199.990** | CMR | Smart TV 43 FHD AI LB65 2026 | | [Falabella (vende Lg Electronics Inc Chile Limitada)](https://www.falabella.com/falabella-cl/product/155754417/smart-tv-lg-43-fhd-ai-lb65-2026) | | |
+| **$209.990** | Tarjeta Cencosud | Samsung UN43U8000HGXZS | 43" 4K Ultra HD · Tizen | [Paris Marketplace](https://www.paris.cl/43-crystal-uhd-u8000h-4k-samsung-vision-ai-smart-tv-2026-MKGJ2RUMBB.html) | $188.991 | = |
+| **$209.990** | cualquier pago | Smart TV 43 LG Full HD WebOS 43LB6500PSB | | [ABC directo](https://www.abc.cl/smart-tv-43-lg-full-hd-webos-43lb6500psb/29592535.html) | | |
+| **$219.990** | CMR | LG 43NU855BPSA | 43" 4K Ultra HD · webOS | [Falabella Marketplace](https://www.falabella.com/falabella-cl/product/155245044/smart-tv-43-lg-nano-4k-uhd-ai-nu85-2026/155245045) | $199.990 | = |
+| **$219.990** | Tarjeta Cencosud | Xiaomi TV A Pro 43 2026 [L43MB-APPH] | 43" 4K Ultra HD · Google TV | [Paris](https://www.paris.cl/qled-smart-tv-43-4k-lm-a-pro-2026-249745999.html) | $209.990 | = |
+| **$219.990** | CMR | 43" Crystal UHD U8000H 4K Vision AI Smart TV (2026) | | [Falabella (vende Samsung)](https://www.falabella.com/falabella-cl/product/153969109/43-crystal-uhd-u8000h-4k-samsung-smart-tv-2026) | | |
+| **$219.990** | CMR | Smart TV 43 NANO 4K UHD AI NU85 2026 + Magic Remote. | | [Falabella (vende Lg Electronics Inc Chile Limitada)](https://www.falabella.com/falabella-cl/product/155245044/smart-tv-43-lg-nano-4k-uhd-ai-nu85-2026) | | |
+| **$219.990** | cualquier pago | SMART TV 43" NANO UHD AI NU800 4K 2026 | | [Falabella (vende Falabella)](https://www.falabella.com/falabella-cl/product/80758814/smart-tv-43-nano-uhd-ai-nu800-4k-2026-lg) | | |
+| **$219.990** | CMR | SMART TV 43" FHD AI LB65 2026 | | [Falabella (vende Falabella)](https://www.falabella.com/falabella-cl/product/80758791/smart-tv-43-fhd-ai-lb65-2026-lg) | | |
+| **$229.990** | CMR | 43" Crystal UHD U8500H 4K Vision AI Smart TV (2026) + Control por Voz | | [Falabella (vende Samsung)](https://www.falabella.com/falabella-cl/product/153969114/43-crystal-uhd-u8500h-4k-samsung-smart-tv-2026) | | |
+| **$229.990** | cualquier pago | 43" Crystal UHD U8000H 4K Vision AI Smart TV (2026) | | [Falabella (vende Falabella)](https://www.falabella.com/falabella-cl/product/80767573/43-crystal-uhd-u8000h-4k-samsung-vision-ai-smart-tv-2026) | | |
+| **$229.990** | CMR | Televisor Smart TV A Pro QLED 43" 4K UHD Google TV 2026. | | [Falabella (vende Xiaomi)](https://www.falabella.com/falabella-cl/product/150774752/xiaomi-tv-a-pro-43u-2026-43-qled-4k-3840-x-2160) | | |
+
+## Resumen por modelo (mejor precio en Chile con CUALQUIER tarjeta, referencia)
 
 | Modelo | Tamaño/Res/Sistema | Mejor precio hoy | Tienda | Mín. histórico (desde mayo) | Precio normal ago–nov | vs. revisión anterior | Veredicto |
 |---|---|---|---|---|---|---|---|
@@ -16,7 +45,7 @@ Actualizado: 2026-11-28 2112 (hora Chile). Fuente: Solotodo (historial por tiend
 | LG 43NU800BPSC | 43" 4K Ultra HD · webOS | **$199.990** | [Paris](https://www.paris.cl/smart-tv-nanocell-43-4k-nano-uhd-ai-nu80-2026-491826999.html) | $179.990 (Paris, 2026-10-07) | $269.990 | = | 🟡 aceptable |
 | TCL 43S5K | 43" Full HD · Google TV | **$199.990** | [Paris Marketplace](https://www.paris.cl/qled-smart-tv-43-full-hd-s5k-MKWUKXD8EB.html) | $169.990 (Ripley Marketplace, 2026-10-27) | $229.828 | = | 🔴 caro vs. su historial |
 | LG 43NU855BPSA | 43" 4K Ultra HD · webOS | **$206.991** | [Ripley Marketplace](https://simple.ripley.cl/MPM10003424856) | $199.990 (Paris Marketplace, 2026-11-11) | $269.990 | = | 🟢 a ≤5% del mínimo histórico |
-| Xiaomi TV A Pro 43 2026 [L43MB-APPH] | 43" 4K Ultra HD · Google TV | **$219.990** | [Paris](https://www.paris.cl/qled-smart-tv-43-4k-lm-a-pro-2026-249745999.html) | $209.990 (Paris, 2026-10-09) | $239.990 |  | 🟢 a ≤5% del mínimo histórico |
+| Xiaomi TV A Pro 43 2026 [L43MB-APPH] | 43" 4K Ultra HD · Google TV | **$219.990** | [Paris](https://www.paris.cl/qled-smart-tv-43-4k-lm-a-pro-2026-249745999.html) | $209.990 (Paris, 2026-10-09) | $239.990 | = | 🟢 a ≤5% del mínimo histórico |
 
 ## Todas las ofertas bajo $200.000 (por tienda)
 

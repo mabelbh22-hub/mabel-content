@@ -161,6 +161,17 @@ def abc():
     return rows
 
 
+CARDS_OK = ("Paris", "Falabella")  # la usuaria tiene Tarjeta Cencosud (Paris) y CMR (Falabella); NO tiene Tarjeta abc
+
+
+def payable(r):
+    """Precio que la usuaria puede pagar: precio con tarjeta solo en Paris (Cencosud) y Falabella (CMR); en otras tiendas, el precio sin tarjeta."""
+    if r["store"].startswith(CARDS_OK):
+        cond = ("Tarjeta Cencosud" if r["store"].startswith("Paris") else "CMR") if r["offer"] < r["normal"] else "cualquier pago"
+        return r["offer"], cond
+    return r["normal"], "cualquier pago"
+
+
 def fmt(v):
     return "–" if v is None else "$" + f"{v:,.0f}".replace(",", ".")
 
@@ -199,9 +210,43 @@ def main():
     for r in st:
         by_model.setdefault(r["model"], []).append(r)
 
+    prev_pay = {}
+    if prev:
+        for r in prev["solotodo"]:
+            if r["available"]:
+                prev_pay[r["model"]] = min(prev_pay.get(r["model"], 1e12), payable(r)[0])
+    pay_rows = []
+    for model, rs in by_model.items():
+        live = [r for r in rs if r["available"]]
+        if not live:
+            continue
+        best = min(live, key=lambda r: payable(r)[0])
+        price, cond = payable(best)
+        mmin = min(r["min"] for r in rs)
+        delta = ""
+        if model in prev_pay:
+            d = price - prev_pay[model]
+            delta = "=" if d == 0 else ("▼ " if d < 0 else "▲ ") + fmt(abs(d))
+        pay_rows.append((price, f"| **{fmt(price)}** | {cond} | {model} | {best['size']}\" {best['res']} · {best.get('os', '')} | "
+                                f"[{best['store']}]({best['url']}) | {fmt(mmin)} | {delta} |"))
+    for r in ab:
+        if r["prices"].get("Internet") and not r["soldout"]:
+            pay_rows.append((r["prices"]["Internet"], f"| **{fmt(r['prices']['Internet'])}** | cualquier pago | {r['model']} | | "
+                                                      f"[ABC directo]({r['url']}) | | |"))
+    for r in fb:
+        if r["best"]:
+            pay_rows.append((r["best"], f"| **{fmt(r['best'])}** | {'CMR' if 'cmrPrice' in r['prices'] and r['prices']['cmrPrice'] == r['best'] else 'cualquier pago'} | "
+                                        f"{r['model']} | | [{r['store']}]({r['url']}) | | |"))
+    pay_rows.sort(key=lambda x: x[0])
+
     lines = [f"# Monitor Smart TV 40–43\" (Samsung, LG, TCL, Xiaomi, Philips, Sony con buen sistema) — presupuesto {fmt(BUDGET)}",
-             f"Actualizado: {stamp.replace('_', ' ')} (hora Chile). Fuente: Solotodo (historial por tienda) + Falabella directo.",
-             "", "## Resumen por modelo (mejor precio actual en Chile)", "",
+             f"Actualizado: {stamp.replace('_', ' ')} (hora Chile). Fuente: Solotodo (historial por tienda) + Falabella y ABC directo.",
+             "", "## ✅ Lo que puedes pagar (cualquier medio de pago, Tarjeta Cencosud en Paris o CMR en Falabella)", "",
+             "| Precio | Condición | Modelo | Tamaño/Res/Sistema | Tienda | Mín. histórico (cualquier tarjeta) | vs. revisión anterior |",
+             "|---|---|---|---|---|---|---|"]
+    lines += [s for p_, s in pay_rows if p_ <= BUDGET + 30_000]
+    pay_alerts = [s for p_, s in pay_rows if p_ < BUDGET]
+    lines += ["", "## Resumen por modelo (mejor precio en Chile con CUALQUIER tarjeta, referencia)", "",
              "| Modelo | Tamaño/Res/Sistema | Mejor precio hoy | Tienda | Mín. histórico (desde mayo) | Precio normal ago–nov | vs. revisión anterior | Veredicto |",
              "|---|---|---|---|---|---|---|---|"]
     alerts = []
@@ -252,8 +297,8 @@ def main():
               "(incluye CyberDay de junio y el Cyber de octubre). 'Precio normal inflado' = el precio tachado subió >15% "
               "sobre su mediana ago–nov, típico truco para mostrar un descuento mayor._"]
     open(os.path.join(BASE, "REPORTE.md"), "w").write("\n".join(lines) + "\n")
-    print("\n".join(lines[:4 + len(summary) + 3]))
-    print("\nBAJO PRESUPUESTO:", *alerts, sep="\n - ")
+    print("\n".join(lines[:6 + len(pay_alerts) + 6]))
+    print("\nPAGABLE BAJO PRESUPUESTO (cualquier pago / Cencosud / CMR):", *pay_alerts, sep="\n ")
 
 
 if __name__ == "__main__":
